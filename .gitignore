@@ -1,0 +1,33 @@
+# Visual Studio / C++ build files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.o
+*.out
+
+# Visual Studio folders
+.vs/
+Debug/
+Release/
+x64/
+ipch/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+
+# Windows temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Compiler / IDE files
+*.log
+*.tlog
+
+# Backup files
+*.bak
+*~
